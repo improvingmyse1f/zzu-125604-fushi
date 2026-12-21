@@ -140,3 +140,74 @@ https://yzbm.zzu.edu.cn/zsml/sszsml/zsmlYjfx/2027/083/125604?ksfs=21
 ## 10. 官方原文关于 2027 复试的表述（目录原文）
 “复试科目：①083001外语口语听力，②083002专业面试，③083003思想政治理论，④083012物流综合理论
 同等学力加试科目：①083004财务管理，②083007系统工程”
+
+---
+
+# 第二轮扩展信源（2026-12-21 补）
+
+## A. 2020—2022 录取 / 复试数据（第三方整理，起底）
+来源：知乎《郑州大学物流/工业工程与管理复试录取情况（近三年2020-2022年）》
+https://zhuanlan.zhihu.com/p/530292763
+- 2022：复试线 213/100/60；计划 19；进复试 23（另特殊计划，共 24）；录取 19；拟录取平均 232、最低 215
+- 2021：复试线 224/100/60；计划 16；进复试 21 + 特殊 2；录取 16 + 特殊 2；平均 236
+- 2020：复试线 194/100/50；计划 15；进复试 16（1 人放弃）；录取 15；平均 217；复试成绩=外语20%+专业能力80%；综合=初试70%+复试30%
+- 加试参考书：《财务管理学》第七版，王化成等，中国人民大学出版社；《系统工程》第五版，汪应洛主编，机械工业出版社（2017）
+- 同文列 125603 工业工程参考书（基础工业工程 易树平 / 管理运筹学 韩伯棠 / 现代质量管理学 苏秦），非 125604
+
+来源：知乎《21年郑大MEM物流工程与管理录取情况分析》
+https://zhuanlan.zhihu.com/p/415404930
+
+## B. 2024 报录
+来源：知乎《2020-2024年郑州大学物流工程与管理报录情况》
+https://zhuanlan.zhihu.com/p/708351336
+- 2024 进复试：全日制 51 + 专项 2；拟录取：统考全日制 28 + 专项 3
+- 拟录取最低 222，平均 239.36；复试线 222/120/50
+- 文内提到 QQ 群 1011674157、复试细则链接（旧链 info/1049/5792.htm）
+
+## C. 2025 复试名单 / 成绩（公众号）
+来源：微信公众号「郑州太奇考研」《2025年郑州大学物流工程与管理复试成绩公示》2025-04-03
+https://mp.weixin.qq.com/s?__biz=MzU2MzQ3NzY2OQ==&mid=2247612876&idx=6&sn=78bedfaa4760811abc30069a7a533978&chksm=fdda72381f345c769db52101f1385b947b8ed7a41e4ddd4c60afa1e036382b3ea3ff21f9538e&scene=27
+- 称 2025 复试线 213/120/50，计划 45，进复试 63 人，最高 251，最低 187（原文附成绩图）
+
+## D. 通用 MEM 物流复试问答（公众号，非郑大原题）
+来源：微信公众号「幂学199管综考研咨询」《MEM物流工程与管理复试真题及解析！》2025-01-21
+https://mp.weixin.qq.com/s?__biz=MzkwMjIwNTU3NQ==&mid=2247517615&idx=1&sn=7c48eba1faa5b065dade20440119c491&chksm=c0abdc47f7dc555183cd22ca5c218b48ddb055db2b6f18ec05289cd5521b7a7f295d2677915f&scene=27
+- 含：第三方物流与第四方物流区别联系、物流系统定义、物流园区规划、自动化仓库优点 等问答
+
+## E. 同院 MEM（125601）参考，非 125604
+- 知乎《【精华】2023郑州大学MEM复试——看这一篇文章就够了（附复试真题参考）》 https://zhuanlan.zhihu.com/p/612833322
+  - 含英语面试常问（自我介绍、优缺点、职业规划、为什么读MEM）与综合面试问题
+- 知乎《2024级丨郑州大学MEM复试攻略：含历年分数线及MEM复试核心六大类真题汇总》 https://zhuanlan.zhihu.com/p/677042919
+- 知乎《郑大MEM复试怎么准备？…》2025-12-27 https://zhuanlan.zhihu.com/p/1988317888042522008
+- 知乎《郑大《工程项目管理》《政治学理论》复试资料》 https://zhuanlan.zhihu.com/p/1998900098944493344
+- mbazd 2026 全日制 MEM 复试 https://www.mbazd.com/news/6992/
+- mbazd 2026 非全日制 MEM 复试 https://www.mbazd.com/news/6991/
+- 知乎问答：郑大mem复试准备 https://www.zhihu.com/question/508708026
+- 知乎问答：郑大复试要注意什么 https://www.zhihu.com/question/354563615
+- 知乎问答：郑大复试真题怎么找 https://www.zhihu.com/question/1979217406393065559
+- 百度贴吧（郑大研究生院吧）物流工程与管理复试求指导 https://tieba.baidu.com/p/7243761871
+
+## F. 课程 / 视频
+- 中国大学MOOC 管理运筹学（北京理工大学，韩伯棠团队，参考书第五版）https://www.icourse163.org/course/BIT-47012
+- B站 管理运筹学 90 课全（韩伯棠）https://www.bilibili.com/video/BV127411a7R7/
+- B站 管理运筹学 89 讲 https://www.bilibili.com/video/BV1kW41147Py/
+- 中国大学MOOC 现代物流学（双语，长安大学）https://www.icourse163.org/course/CHD-1462099164
+- 智慧树 现代物流学 https://coursehome.zhihuishu.com/courseHome/1000007581/137675/18
+- 超星 物流技术与装备 https://mooc1.chaoxing.com/mooc-ans/course/portal/I68tV_63YdyeQ2nc6SkvOQ==
+- B站 27 郑大 MEM 复试流程+真题展示（奶酪塔塔）https://www.bilibili.com/video/BV15gxC61Eys/
+- B站 2026 郑大 MEM 全日制（海豚MBA）https://www.bilibili.com/video/BV1d76cBcEeU/
+- B站 2026 郑大 MEM 非全（海豚MBA）https://www.bilibili.com/video/BV1fG6cBeEG9/
+- B站 2024 郑大 125604 系统工程加试（盛双传媒）https://www.bilibili.com/video/BV1u2421N7UT/
+- B站 2024 郑大 125603 管理运筹学部分（盛双传媒）https://www.bilibili.com/video/BV13J4m1a7ug/
+
+## G. 官方入口补
+- 郑大管理学院·硕士招生栏目 https://www7.zzu.edu.cn/glxy/zsjy/sszs.htm
+- 郑大管理学院·通知公告 https://www7.zzu.edu.cn/glxy/index/tzgg.htm
+- 郑大招生网·物流管理专业介绍 https://ao.zzu.edu.cn/yxzy/lglyx/glgcxy/wlgl.htm
+
+## H. 第三方机构资料（非真题，仅练题型）
+- 百度文库 2025 郑大 125604 物流综合理论复试资料（五套模拟题） https://wenku.baidu.com/view/2d15b17dbaf3f90f76c66137ee06eff9aef849ec.html
+- Book118 2025 郑大 125604 物流综合理论 https://max.book118.com/html/2025/0809/7116065132010143.shtm
+- kaoyanwu 郑大物流工程与管理 https://kaoyanwu.cn/majorinfo/225462.html
+- mianti 35 道郑大物流工程与管理复试面试题 https://mianti.zcmima.cn/kaoyanfushi/25305.html
+- 必背60题（26届物流复试高频面试题）https://max.book118.com/html/2026/0318/7101025131011062.shtm
